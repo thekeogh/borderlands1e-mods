@@ -1,0 +1,13 @@
+[project]
+name = "Gear Rating"
+version = "0.1.0"
+authors = [{ name = "keogh" }]
+description = """Rates weapons and shields on their item cards.
+Weapon scores are only meaningful against guns of the same type."""
+
+[tool.sdkmod]
+name = "Gear Rating"
+supported_games = ["BL1E"]
+coop_support = "Unknown"
+auto_enable = true
+license = { name = "GPL3", url = "https://choosealicense.com/licenses/gpl-3.0/" }
